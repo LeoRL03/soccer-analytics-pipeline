@@ -1,0 +1,7 @@
+# Ignore Python caching files
+__pycache__/
+*.pyc
+
+# Ignore local data storage files
+*.csv
+*.db
